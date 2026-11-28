@@ -1,5 +1,40 @@
 # Releases
 
+## Release 1.4 (test 26), 28 November 2026
+
+The benchmark in the launcher, the vote after a match fixed, and watching tested. **Both players need Release 1.4**:
+it doesn't play with Release 1.3 or older (the game's simulation changed), with codes or in rooms.
+
+- **The benchmark is built in.** The launcher's new **Benchmark** tab runs it: the game plays a CPU match by itself
+  (Saber against Archer, about 2 minutes; don't touch it, Esc stops it) and then says how the game runs on your PC
+  (full speed, small dips, too slow), what to try, and the numbers: speed in the fight, the slowest frames, frame
+  times, stutter, button to screen, the processor and the graphics card, each with its change since your last run.
+  `Benchmark.bat` runs the same without the launcher. Your keys, controllers and settings are never used.
+- **Measure a match...** (on Benchmark and History) measures one of your own matches the same way. Only matches
+  played with this release can be measured.
+- **Make a zip for an issue** packs a run's numbers and logs; **Report a problem** then fills the issue with the main
+  numbers. The first run after a new release or graphics driver can show a hitch while the graphics card prepares
+  the game's effects: run it again for your PC's usual numbers.
+- **Both players pick after a match again.** In the vote, Cross and Circle both pick, whichever you press. In 1.3 a
+  player who pressed Circle could not pick, and when the time ran out the game went to Character Select. No press
+  reaches the game's own menu until the vote has decided, and watchers see each pick under the score.
+- **Watching was tested** with one to three watchers: from the start, late (during a round, during the vote, after
+  a rematch), over a slow and a lossy connection, with different screen shapes and button layouts. Each followed the
+  match to its end with the same game as the players. `Watch test - one PC.bat` plays a scripted session with two
+  watchers on your PC (a few minutes, nothing to press) and leaves one zip with every log.
+- **The launcher (0.9.0)** has the Benchmark tab (Ctrl+6).
+
+**Download** [`builds/FateUC-RollbackTest-26.zip`](builds/FateUC-RollbackTest-26.zip). To update, close the game and the launcher, then
+either copy the new folder's files over your Release 1.3 folder (your keys, settings, name and history stay), or
+extract it into a new folder: at its first start, **4. Older settings** brings your keys, controller settings and disc
+choice from the old one. This release contains none of the game's files or data either: it runs from your own disc
+image.
+
+**Try first:** the Benchmark tab (twice), then a match online and its vote with Circle; if you can, watch a room's
+match or run the watch test.
+
+**SHA-256** of `FateUC-RollbackTest-26.zip` (32,436,672 bytes): `e5eb335e773ef8fbc741c293a89fa7b79449af5028ddacf95ebf45744511aac3`
+
 ## Release 1.3 (test 25), 21 November 2026
 
 Menus, buttons and keys, from your notes. **Both players need Release 1.3**: it doesn't play with Release 1.2 or
@@ -27,7 +62,7 @@ older (the game's simulation changed), with codes or in rooms.
 - **The launcher (0.8.1):** **Report a problem** is at the bottom right of its window on every tab, with a note that
   it needs a GitHub account.
 
-**Download** [`builds/FateUC-RollbackTest-25.zip`](builds/FateUC-RollbackTest-25.zip). To update, close the game and the launcher, then
+**Download** [`builds/old/FateUC-RollbackTest-25.zip`](builds/old/FateUC-RollbackTest-25.zip). To update, close the game and the launcher, then
 either copy the new folder's files over your Release 1.2 folder (your keys, settings, name and history stay), or
 extract it into a new folder: at its first start, **4. Older settings** brings your keys, controller settings and disc
 choice from the old one. This release contains none of the game's files or data either: it runs from your own disc

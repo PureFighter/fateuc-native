@@ -22,7 +22,7 @@ key and file).
 1. Open the current release's zip in [`builds`](builds) (the front page names it) and press **Download raw file**
    (the download button at the top right of the file's page).
 2. Right-click the zip, **Properties**, tick **Unblock**, **OK**.
-3. Extract it into a folder of its own, for example `Documents\FateUC\FateUC-RollbackTest-25` (not inside Program
+3. Extract it into a folder of its own, for example `Documents\FateUC\FateUC-RollbackTest-26` (not inside Program
    Files).
 4. Put your `.iso` into that folder, or one level up (`Documents\FateUC`) so that every release finds it.
 5. Double-click **`FateUC.exe`**, the launcher. The programs are not signed, so Windows may say "Windows protected
@@ -94,7 +94,7 @@ Good to know:
 | My controls aren't kept after a restart | Since Release 1.3, **F1 > Change keys**, **F1 > Controllers** and the game's own CONTROLLER SETTINGS are all kept. If one isn't, report it with the zip |
 | The game won't close, or the launcher says a game is already running | Since Release 1.2 a game that hasn't closed 8 seconds after you quit ends itself. In the launcher, **Close it...** (then **End it...**) closes a game started outside it |
 | The controller does nothing, or shows up twice | In **Settings > Game** (or the F1 menu), set Controllers to **XInput only** or **DirectInput only** |
-| Hitches, slowdown, input lag, characters jumping | Note the ping and input delay (F4) and when it happened, and report |
+| Hitches, slowdown, input lag, characters jumping | Note the ping and input delay (F4) and when it happened, and report. For slowdown on your own PC, run the launcher's **Benchmark** (twice the first time) and attach its zip (**Make a zip for an issue**) |
 | "DESYNC" | Write down what each screen showed, and report with both zips |
 
 ## 8. Who's who

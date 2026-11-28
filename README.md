@@ -16,12 +16,13 @@ A fan-made native PC port of the PS2 fighting game *Fate/unlimited codes* (Japan
 - **Rollback netplay** (GekkoNet), with an automatic input delay in two feels, Responsive and Smooth;
 - **Rooms** for up to 8 players: two seats, a queue, Accept, and everyone else watches live;
 - **Practice mode** with frame data, move lists in English, input history and recordings;
-- **Widescreen** for every screen shape, and a launcher with your profile and match history.
+- **Widescreen** for every screen shape, and a launcher with your profile and match history;
+- **A benchmark** in the launcher: how the game runs on your PC, in words and numbers, and the speed of your own matches.
 
 It is not affiliated with or endorsed by Type-Moon, Cavia, Eighting or Capcom.
 
-**Current release: Release 1.3** (test 25): [`builds/FateUC-RollbackTest-25.zip`](builds/FateUC-RollbackTest-25.zip). What's in it and its
-SHA-256: [RELEASES.md](RELEASES.md). Both players need Release 1.3: it doesn't connect with Release 1.2 or older, and
+**Current release: Release 1.4** (test 26): [`builds/FateUC-RollbackTest-26.zip`](builds/FateUC-RollbackTest-26.zip). What's in it and its
+SHA-256: [RELEASES.md](RELEASES.md). Both players need Release 1.4: it doesn't connect with Release 1.3 or older, and
 the screens say so.
 
 ## Get started
@@ -49,6 +50,7 @@ goes wrong. The zip's `README.txt` is the full manual (every setting, key and fi
 | **Join** | Online as player 2: type the code |
 | **Room** | Rooms for up to 8: two seats, a queue, Accept, and everyone else watches live; practice while you wait |
 | **History** | Your online sessions and matches |
+| **Benchmark** | The game plays a CPU match by itself and says how it runs on your PC, with what to try; **Measure a match...** measures one of your own |
 | **Reports** | The last session's connection report, your report zips, and **Report a problem** |
 | **Settings** | Profile (your name and stats), Game (picture, controllers), Online (Responsive or Smooth), About (credits) |
 
