@@ -16,14 +16,16 @@ A fan-made native PC port of the PS2 fighting game *Fate/unlimited codes* (Japan
 - **Rollback netplay** (GekkoNet), with an automatic input delay in two feels, Responsive and Smooth;
 - **Rooms** for up to 8 players: two seats, a queue, Accept, and everyone else watches live;
 - **Practice mode** with frame data, move lists in English, input history and recordings;
-- **Widescreen** for every screen shape, and a launcher with your profile and match history;
+- **Widescreen** for every screen shape;
+- **Moonlit, the launcher:** a casual match search (also from inside the practice), friends, your profile and match
+  history;
 - **A benchmark** in the launcher: how the game runs on your PC, in words and numbers, and the speed of your own matches.
 
 It is not affiliated with or endorsed by Type-Moon, Cavia, Eighting or Capcom.
 
-**Current release: Release 1.4** (test 26): [`builds/FateUC-RollbackTest-26.zip`](builds/FateUC-RollbackTest-26.zip). What's in it and its
-SHA-256: [RELEASES.md](RELEASES.md). Both players need Release 1.4: it doesn't connect with Release 1.3 or older, and
-the screens say so.
+**Current release: Release 1.4.1** (test 26): [`builds/FateUC-Release-1.4.1.zip`](builds/FateUC-Release-1.4.1.zip). What's in it and
+its SHA-256: [RELEASES.md](RELEASES.md). It plays with Release 1.4 (both are test 26), and doesn't connect with
+Release 1.3 or older; the screens say so.
 
 ## Get started
 
@@ -33,9 +35,10 @@ file, and a controller, an arcade stick or the keyboard.
 1. Download the current release's zip from [`builds`](builds): click it, then **Download raw file** (top right).
 2. Right-click the zip, **Properties**, tick **Unblock**, **OK**. Then extract it into a folder of its own.
 3. Put your `.iso` into that folder, or into the folder above it so that every release finds it.
-4. Double-click **`FateUC.exe`**, the launcher. The programs are not signed, so Windows may say "Windows protected
-   your PC": press **More info**, then **Run anyway**. If Windows asks whether `ps2run.exe` may use the network,
-   allow it.
+4. Double-click **`FateUC.exe`**, the launcher (Moonlit). The programs are not signed, so Windows may say "Windows
+   protected your PC": press **More info**, then **Run anyway**. If Windows asks whether `ps2run.exe` may use the
+   network, allow it. Its new look needs Microsoft Edge WebView2 (Windows 11 has it; Windows 10 gets it with Edge);
+   without it the launcher opens its classic screens.
 5. The first start checks the game and your disc, and asks for your name: the one other players see.
 
 The [tester guide](TESTER-GUIDE.md) has the rest: playing online, rooms, reporting, and what to do when something
@@ -43,27 +46,25 @@ goes wrong. The zip's `README.txt` is the full manual (every setting, key and fi
 
 ## Play
 
-| In the launcher | What it does |
+| In Moonlit, the launcher | What it does |
 | --- | --- |
-| **Home** | Play offline, or Practice against the dummy with the characters and stage you pick |
-| **Host** | Online as player 1: your game shows a 5-digit code; send it to the other player only |
-| **Join** | Online as player 2: type the code |
-| **Room** | Rooms for up to 8: two seats, a queue, Accept, and everyone else watches live; practice while you wait |
+| **Home** | Play offline, Practice against the dummy, **Find a casual match**, and **Host** or **Join** with a 5-digit code |
+| **Lobby** | The casual search (your region first, after a minute anyone; practise while you wait), and rooms for up to 8 (in the classic screens for now): two seats, a queue, Accept, and everyone else watches live |
+| **Friends** | Your friends and what they play, requests, and the players you met recently |
 | **History** | Your online sessions and matches |
-| **Benchmark** | The game plays a CPU match by itself and says how it runs on your PC, with what to try; **Measure a match...** measures one of your own |
-| **Reports** | The last session's connection report, your report zips, and **Report a problem** |
-| **Settings** | Profile (your name and stats), Game (picture, controllers), Online (Responsive or Smooth), About (credits) |
+| **Replays** | Your replays, and the **Benchmark**: the game plays a CPU match by itself and says how it runs on your PC; **Measure a match...** measures one of your own |
+| **Settings** | Profile (your name, stats and player id), Play (the window, and the game's own settings: keys, controllers, picture), Online (Responsive or Smooth, your region, the match sound, Select + R1), Game files (the disc), About (credits), Report (Report a problem, your report zips), Classic layout |
 
 - No port forwarding is needed in most homes: the games meet through a small code server, ask the router to open
   the port, or call each other at once. When they can't get through, the windows say why.
 - In the game: **F1** opens the menu (**Start** in practice), **F4** shows or hides the session line (ping, input
-  delay, rollbacks), **F11** switches full screen.
+  delay, rollbacks), **F11** switches full screen. In a practice started from the launcher, **Select + R1** starts
+  and stops the casual search, and the menu's **Network** tab does too.
 
 ## Report a problem
 
-Press **Report a problem** at the bottom right of the launcher (it needs a GitHub account), on the Reports tab, or
-after a session. It opens a new issue here with
-the build, your setup, the ping and your PC already filled in, and it shows your report zip. Write what happened,
+Press **Report a problem** in the launcher's **Settings > Report** (it needs a GitHub account). It opens a new issue
+here with the build, your setup, the ping and your PC already filled in, and it shows your report zip. Write what happened,
 then drag **both players'** report zips into the box. You can also open an issue yourself with the **Report** template.
 
 **Issues are public.** The report zips hide IP addresses, codes and your Windows user folder, but anyone can read

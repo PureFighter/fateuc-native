@@ -1,5 +1,48 @@
 # Releases
 
+## Release 1.4.1 (test 26), 20 December 2026
+
+Moonlit, the new launcher with a casual match search, the search inside the practice, clearer tabs and input
+display, and the launcher's colours in the game. **It plays with Release 1.4**: both are test 26, the same game
+underneath. It doesn't play with Release 1.3 or older.
+
+- **Moonlit, the launcher (0.12.5).** A new look, and the lobby: **Find a casual match** (Home or the Lobby tab)
+  pairs you with someone who has the same game version, your region first and after a minute anyone. The room asks
+  you both to accept, one of you hosts, and there's no code to type; after a match it asks again for a rematch.
+  Casual matches are never rated. You can practise while you wait, and you hear a sound when a match is found (the
+  launcher's own chime, or your own `.wav`). **Friends:** send a request from Recently played or by a player id.
+  Your player id, and a backup of it, are in **Settings > Profile**. Rooms (Lobby), Host and Join (Home), History,
+  the Benchmark (Replays) and Reports (Settings > Report) are all still there, and **Settings > Classic layout**
+  opens the old screens. Its notes are `README-launcher.txt`. The new look needs Microsoft Edge WebView2 (Windows 11
+  has it; Windows 10 gets it with Edge); without it the launcher opens the classic screens.
+- **Search while you practise.** The practice menu (Start) has a new tab, **Network**: Search for a casual match /
+  Stop searching, the time the search runs, your region, and what the launcher says. It works in a practice started
+  from the launcher. **Select + R1** (Back + RB on Xbox, Share + R1 on PlayStation) starts and stops the search
+  without opening the menu; Select + Cross still plays your recording. While the launcher searches, a line at the
+  bottom centre of the screen says so, with a blinking dot and the time; then **Match found:** and the other
+  player's name, until the prompt asks you both to accept. Your practice closes and the match starts.
+- **Clearer tabs.** The practice menu's tabs are buttons on a band of their own, the open one light cyan. With five
+  tabs they use short names: Training, Record & play, Network, Game, Display. L1 and R1 (or Tab) switch them.
+- **A clearer input display.** In the input history and the stick display, the buttons you aren't pressing are
+  greyed and see-through, so the layout shows only faintly; the pressed ones are bright, with white symbols and a
+  white edge. The newest line has a band behind it.
+- **The launcher's colours** (navy, light cyan and white) in the quick menu, the practice screens, the match prompt
+  and the vote after a match. `keys.ini` `menu_highlight = amber` keeps the solid amber bar of the row you're on.
+- **The same game as Release 1.4.** A match recorded with Release 1.4 replays the same on 1.4.1, checkpoint for
+  checkpoint. More of the game's vector programs are built in (374, Release 1.4 had 315).
+
+**Download** [`builds/FateUC-Release-1.4.1.zip`](builds/FateUC-Release-1.4.1.zip). To update from Release 1.4, close
+the game and the launcher, then either copy the new folder's files over your Release 1.4 folder (your keys,
+settings, name and history stay), or extract it into a new folder: at its first start, **4. Older settings** brings
+your keys, controller settings and disc choice from the old one. This release contains none of the game's files or
+data either: it runs from your own disc image.
+
+**Try first:** a practice from the launcher, then **Network > Search for a casual match** (or Select + R1) and the
+line at the bottom of the screen; the input history (Training tab). With a friend on 1.4.1: **Find a casual match**
+at the same time.
+
+**SHA-256** of `FateUC-Release-1.4.1.zip` (33,764,864 bytes): `930bfa9808bcb4732401378e5ffa5ca646424144b9f28a8ddb3f6a8a4fda6f1a`
+
 ## Release 1.4 (test 26), 28 November 2026
 
 The benchmark in the launcher, the vote after a match fixed, and watching tested. **Both players need Release 1.4**:
@@ -24,7 +67,7 @@ it doesn't play with Release 1.3 or older (the game's simulation changed), with 
   watchers on your PC (a few minutes, nothing to press) and leaves one zip with every log.
 - **The launcher (0.9.0)** has the Benchmark tab (Ctrl+6).
 
-**Download** [`builds/FateUC-RollbackTest-26.zip`](builds/FateUC-RollbackTest-26.zip). To update, close the game and the launcher, then
+**Download** [`builds/old/FateUC-RollbackTest-26.zip`](builds/old/FateUC-RollbackTest-26.zip). To update, close the game and the launcher, then
 either copy the new folder's files over your Release 1.3 folder (your keys, settings, name and history stay), or
 extract it into a new folder: at its first start, **4. Older settings** brings your keys, controller settings and disc
 choice from the old one. This release contains none of the game's files or data either: it runs from your own disc

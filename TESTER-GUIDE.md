@@ -22,12 +22,13 @@ key and file).
 1. Open the current release's zip in [`builds`](builds) (the front page names it) and press **Download raw file**
    (the download button at the top right of the file's page).
 2. Right-click the zip, **Properties**, tick **Unblock**, **OK**.
-3. Extract it into a folder of its own, for example `Documents\FateUC\FateUC-RollbackTest-26` (not inside Program
+3. Extract it into a folder of its own, for example `Documents\FateUC\FateUC-Release-1.4.1` (not inside Program
    Files).
 4. Put your `.iso` into that folder, or one level up (`Documents\FateUC`) so that every release finds it.
-5. Double-click **`FateUC.exe`**, the launcher. The programs are not signed, so Windows may say "Windows protected
-   your PC": press **More info**, then **Run anyway**. If Windows asks whether `ps2run.exe` may use the network,
-   allow it.
+5. Double-click **`FateUC.exe`**, the launcher (Moonlit). The programs are not signed, so Windows may say "Windows
+   protected your PC": press **More info**, then **Run anyway**. If Windows asks whether `ps2run.exe` may use the
+   network, allow it. Its new look needs Microsoft Edge WebView2 (Windows 11 has it; Windows 10 gets it with Edge);
+   without it the launcher opens its classic screens, which **Settings > Classic layout** also opens.
 6. The first start checks the game and your disc, can bring your keys and controller settings over from an older
    folder, and asks for your name: the one other players see. You can change it later in **Settings > Profile**.
 
@@ -37,7 +38,10 @@ key and file).
   controller and the picture there first.
 - **1 against 1:** one player presses **Host** and gets a 5-digit code, and sends it to the other player only. The
   other player presses **Join** and types it.
-- **Rooms:** one player makes a room in the **Room** tab and shares its 6-digit code. Up to 8 players join. Two of
+- **Casual match:** press **Find a casual match** (Home or the **Lobby** tab). The launcher pairs you with someone who
+  has the same game version, the room asks you both to accept, and the match starts with no code to type. You can
+  practise while you wait: in the practice, **Select + R1** or the menu's **Network** tab starts and stops the search.
+- **Rooms:** one player makes a room in the **Lobby** tab and shares its 6-digit code. Up to 8 players join. Two of
   them **Sit**, both press **Accept**, and the match starts by itself. Everyone else watches it live, and anyone
   waiting can press **Practice** until their turn.
 - **In the game:** **F1** opens the menu (**Start** in practice), **F4** shows or hides the session line (ping, input
@@ -49,18 +53,18 @@ key and file).
 
 ## 4. A test session
 
-1. Agree on a time with your friends. Everyone uses the **same release**: different releases don't connect.
+1. Agree on a time with your friends. Everyone uses the **same release**: different releases don't connect
+   (Release 1.4 and 1.4.1 are the same game, and play together).
 2. The release's notes in [RELEASES.md](RELEASES.md) say what to try first; then just play.
 3. Keep the launcher open while you play. When a game closes, the launcher packs a **report zip** for that session
-   (see its **Reports** tab).
+   (**Settings > Report**, then **The reports on this PC**).
 4. Afterwards, each player reports (section 5). A session where everything went well is worth a report too.
 
 ## 5. Report
 
-1. Press **Report a problem** in the launcher: at the bottom right of its window (every tab), on the **Reports** tab,
-   or in the summary after a session or a room match. It needs a GitHub account. Your browser opens a new issue
-   here with the build, your setup, the ping and your PC filled in, and a
-   folder opens with your report zip selected.
+1. Press **Report a problem** in the launcher, in **Settings > Report**. It needs a GitHub account. Your browser
+   opens a new issue here with the build, your setup, the ping and your PC filled in, and a folder opens with your
+   report zip selected.
 2. Write what happened, when, and whether it happened again.
 3. Drag **both players'** report zips into the box. Pictures or a short video help a lot: drag them in too.
 4. One problem per issue. Without the launcher, open **Issues > New issue** and choose **Report**.
@@ -78,7 +82,8 @@ Good to know:
 ## 6. When a new release comes out
 
 - The front page names it, and [RELEASES.md](RELEASES.md) says what changed. PureFighter announces new releases.
-- Both players need the new release: older and newer releases don't connect.
+- Both players need the new release: older and newer releases don't connect, unless its notes say it plays with
+  the one before (as Release 1.4.1 does with 1.4).
 - Extract the new zip into a new folder next to the old one. At its first start, **4. Older settings** brings your
   keys, controller settings and disc choice over; type your name again. Keep the old folder until the new one works
   for you. Or close the game and the launcher and copy the new release's files over the old folder: your name and
@@ -93,8 +98,8 @@ Good to know:
 | Can't connect | Check that you're both on the same release, read what the window says, swap who hosts, try again; then report with both zips |
 | My controls aren't kept after a restart | Since Release 1.3, **F1 > Change keys**, **F1 > Controllers** and the game's own CONTROLLER SETTINGS are all kept. If one isn't, report it with the zip |
 | The game won't close, or the launcher says a game is already running | Since Release 1.2 a game that hasn't closed 8 seconds after you quit ends itself. In the launcher, **Close it...** (then **End it...**) closes a game started outside it |
-| The controller does nothing, or shows up twice | In **Settings > Game** (or the F1 menu), set Controllers to **XInput only** or **DirectInput only** |
-| Hitches, slowdown, input lag, characters jumping | Note the ping and input delay (F4) and when it happened, and report. For slowdown on your own PC, run the launcher's **Benchmark** (twice the first time) and attach its zip (**Make a zip for an issue**) |
+| The controller does nothing, or shows up twice | In the game's **F1 > Controllers** (or the launcher's **Settings > Play > Open the game's settings**), set Controllers to **XInput only** or **DirectInput only** |
+| Hitches, slowdown, input lag, characters jumping | Note the ping and input delay (F4) and when it happened, and report. For slowdown on your own PC, run the launcher's **Benchmark** (under **Replays**; twice the first time) and attach its zip (**Make a zip for an issue**) |
 | "DESYNC" | Write down what each screen showed, and report with both zips |
 
 ## 8. Who's who
